@@ -1,0 +1,347 @@
+/* ============================================================
+   WP Offline Sync - Admin Styles
+   ============================================================ */
+
+/* ── Layout ─────────────────────────────────────────────── */
+
+.wp-offline-sync-wrap {
+	margin: 20px 0;
+}
+
+.wp-offline-sync-wrap h1 .dashicons {
+	font-size: 28px;
+	vertical-align: middle;
+	margin-right: 6px;
+	margin-top: -14px;
+	line-height: 1;
+}
+
+/* ── Status badge ────────────────────────────────────────── */
+
+.wp-offline-sync-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 12px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.5px;
+	margin-left: 10px;
+	vertical-align: middle;
+	text-transform: uppercase;
+}
+
+.badge-success { background: #00a32a; color: #fff; }
+.badge-warning { background: #dba617; color: #fff; }
+.badge-error   { background: #d63638; color: #fff; }
+
+#wp-offline-sync-status-badge { margin-top: -8px; }
+
+/* ── Tabs ────────────────────────────────────────────────── */
+
+.wp-offline-sync-tabs {
+	display: flex;
+	gap: 0;
+	border-bottom: 2px solid #c3c4c7;
+	margin: 20px 0 0;
+	padding: 0;
+}
+
+.wp-offline-sync-tab {
+	background: none;
+	border: none;
+	border-bottom: 3px solid transparent;
+	margin-bottom: -2px;
+	padding: 10px 20px;
+	cursor: pointer;
+	font-size: 14px;
+	color: #3c434a;
+	transition: color .15s, border-color .15s;
+}
+
+.wp-offline-sync-tab:hover  { color: #2271b1; }
+
+.wp-offline-sync-tab.active {
+	color: #2271b1;
+	border-bottom-color: #2271b1;
+	font-weight: 600;
+}
+
+/* ── Panels ──────────────────────────────────────────────── */
+
+.wp-offline-sync-panel          { display: none; padding: 20px 0; }
+.wp-offline-sync-panel.active   { display: block; }
+
+/* ── Toolbar ─────────────────────────────────────────────── */
+
+.wp-offline-sync-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 16px;
+	flex-wrap: wrap;
+}
+
+.button-danger {
+	color: #d63638 !important;
+	border-color: #d63638 !important;
+}
+
+.button-danger:hover,
+.button-danger:focus {
+	background: #d63638 !important;
+	color: #fff !important;
+}
+
+.wp-offline-sync-count {
+	color: #646970;
+	font-size: 13px;
+}
+
+/* ── Cache table ─────────────────────────────────────────── */
+
+.wp-offline-sync-table .col-size    { width: 100px; white-space: nowrap; }
+.wp-offline-sync-table .col-date    { width: 160px; white-space: nowrap; }
+.wp-offline-sync-table .col-actions { width: 150px; white-space: nowrap; }
+
+.wp-offline-sync-table .url-path {
+	color: #646970;
+	word-break: break-all;
+	display: block;
+	margin-top: 2px;
+}
+
+.wp-offline-sync-loading,
+.wp-offline-sync-empty {
+	color: #646970;
+	font-style: italic;
+	padding: 16px 0;
+	margin: 0;
+}
+
+.wp-offline-sync-error { color: #d63638; padding: 16px 0; }
+
+/* ── Metrics ─────────────────────────────────────────────── */
+
+.wp-offline-sync-metrics-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fill, minmax( 180px, 1fr ) );
+	gap: 16px;
+	margin-bottom: 28px;
+}
+
+.wp-offline-sync-metric-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.metric-label {
+	font-size: 11px;
+	font-weight: 700;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.6px;
+}
+
+.metric-value {
+	font-size: 24px;
+	font-weight: 700;
+	color: #1e1e1e;
+	line-height: 1.2;
+}
+
+/* ── Size list ───────────────────────────────────────────── */
+
+#wp-offline-sync-url-sizes h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.wp-offline-sync-size-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	max-width: calc(100% - 30px);
+}
+
+.wp-offline-sync-size-list li {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	grid-template-rows: auto 6px;
+	column-gap: 12px;
+	row-gap: 4px;
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.wp-offline-sync-size-list li:last-child { border-bottom: none; }
+
+.size-label {
+	grid-column: 1;
+	grid-row: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-size: 13px;
+	min-width: 0;
+}
+
+.size-val {
+	grid-column: 2;
+	grid-row: 1;
+	white-space: nowrap;
+	font-size: 12px;
+	color: #646970;
+	text-align: right;
+	align-self: center;
+}
+
+.size-bar-wrap {
+	grid-column: 1 / -1;
+	grid-row: 2;
+	background: #f0f0f1;
+	border-radius: 3px;
+	height: 6px;
+	overflow: hidden;
+}
+
+.size-bar {
+	height: 100%;
+	background: #2271b1;
+	border-radius: 3px;
+	transition: width .3s ease;
+}
+
+/* ── Toggle switch ───────────────────────────────────────── */
+
+.wp-offline-sync-toggle {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+}
+
+.wp-offline-sync-toggle input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+	position: absolute;
+}
+
+.wp-offline-sync-toggle-slider {
+	position: absolute;
+	inset: 0;
+	background: #c3c4c7;
+	border-radius: 24px;
+	cursor: pointer;
+	transition: background .2s;
+}
+
+.wp-offline-sync-toggle-slider::before {
+	content: '';
+	position: absolute;
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background: #fff;
+	border-radius: 50%;
+	transition: transform .2s;
+	box-shadow: 0 1px 3px rgba(0,0,0,.3);
+}
+
+.wp-offline-sync-toggle input:checked + .wp-offline-sync-toggle-slider { background: #2271b1; }
+.wp-offline-sync-toggle input:checked + .wp-offline-sync-toggle-slider::before { transform: translateX(20px); }
+
+.wp-offline-sync-toggle input:focus-visible + .wp-offline-sync-toggle-slider {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+/* ── Save status ─────────────────────────────────────────── */
+
+#wp-offline-sync-save-status        { margin-left: 12px; font-weight: 600; }
+.wp-offline-sync-save-ok            { color: #00a32a; }
+.wp-offline-sync-save-error         { color: #d63638; }
+
+/* ── Modal ───────────────────────────────────────────────── */
+
+.wp-offline-sync-modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, .55);
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wp-offline-sync-modal[hidden] { display: none; }
+
+.wp-offline-sync-modal-content {
+	background: #fff;
+	border-radius: 6px;
+	padding: 28px;
+	max-width: 820px;
+	width: 92%;
+	max-height: 80vh;
+	overflow-y: auto;
+	position: relative;
+	box-shadow: 0 8px 40px rgba(0,0,0,.25);
+}
+
+.wp-offline-sync-modal-close {
+	position: absolute;
+	top: 14px;
+	right: 18px;
+	background: none;
+	border: none;
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+	color: #646970;
+	padding: 0;
+}
+
+.wp-offline-sync-modal-close:hover { color: #1e1e1e; }
+
+/* ── Meta definition list ────────────────────────────────── */
+
+.wp-offline-sync-meta {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 6px 20px;
+	margin: 0 0 20px;
+	font-size: 13px;
+}
+
+.wp-offline-sync-meta dt { font-weight: 600; color: #3c434a; white-space: nowrap; }
+.wp-offline-sync-meta dd { margin: 0; word-break: break-all; }
+.wp-offline-sync-meta code { background: #f6f7f7; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+
+/* ── HTML preview ─────────────────────────────────────────────────────────────────── */
+
+details > summary {
+	cursor: pointer;
+	font-weight: 600;
+	color: #2271b1;
+	margin-bottom: 10px;
+}
+
+.wp-offline-sync-html-preview {
+	background: #1e1e1e;
+	color: #d4d4d4;
+	padding: 16px;
+	border-radius: 4px;
+	font-size: 11px;
+	line-height: 1.6;
+	overflow: auto;
+	max-height: 420px;
+	white-space: pre-wrap;
+	word-break: break-all;
+	margin: 0;
+}
